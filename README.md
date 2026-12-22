@@ -13,6 +13,8 @@ database is described below.
 
 **Clickable mock screens:** https://muzamil7-tech.github.io/management/prototype.html
 
+**Figma designs:** https://www.figma.com/design/Cq9enQiM7egfai1ONgwocg/CCMS-Mock-Screens
+
 ## Team
 
 - M Muzamil Khalil
