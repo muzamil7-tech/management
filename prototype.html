@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mock screens | CCMS</title>
+  <link rel="stylesheet" href="static/style.css">
+  <link rel="stylesheet" href="web/web.css">
+</head>
+<body>
+  <header>
+    <a class="brand" href="index.html">CCMS <span>Campus Canteen</span></a>
+    <nav>
+      <a href="index.html#menu">Order food</a>
+      <a href="index.html#kitchen">Kitchen</a>
+      <a href="index.html#manage">Manage menu</a>
+      <a href="prototype.html" aria-current="page">Mock screens</a>
+    </nav>
+  </header>
+  <main>
+    <h1>Mock screens</h1>
+    <p>These are designs with sample data. Click the buttons inside a screen to move through the flow, or pick a screen below.</p>
+    <div class="flow" id="flow"></div>
+    <div class="screen" id="screen"></div>
+  </main>
+  <script>
+    // Each link is [x, y, width, height, target screen, label] in the units of the SVG.
+    const tabs = [[0, 780, 130, 64, "02_menu", "Menu"], [130, 780, 130, 64, "04_order_token", "Orders"], [260, 780, 130, 64, "05_wallet", "Wallet"]];
+    const staffNav = [[260, 14, 84, 36, "06_kitchen_display", "Kitchen"], [360, 14, 122, 36, "07_manage_menu", "Manage menu"], [498, 14, 84, 36, "08_sales_report", "Reports"]];
+    const back = [10, 40, 60, 50, "02_menu", "Back"];
+    const screens = {
+      "01_login": ["Login", [[24, 566, 342, 50, "02_menu", "Sign in"]]],
+      "02_menu": ["Menu", [[20, 706, 350, 56, "03_checkout", "Checkout"], ...tabs]],
+      "03_checkout": ["Checkout", [back, [20, 766, 350, 52, "04_order_token", "Pay"]]],
+      "04_order_token": ["Order token", [back, [20, 700, 350, 48, "02_menu", "Cancel order"], ...tabs]],
+      "05_wallet": ["Wallet", tabs],
+      "06_kitchen_display": ["Kitchen display", staffNav],
+      "07_manage_menu": ["Manage menu", staffNav],
+      "08_sales_report": ["Sales report", staffNav],
+    };
+
+    async function show() {
+      const name = screens[location.hash.slice(1)] ? location.hash.slice(1) : "01_login";
+      const phone = name < "06";
+      const [width, height] = phone ? [390, 844] : [1280, 800];
+      document.getElementById("flow").innerHTML = Object.entries(screens).map(([key, [title]]) =>
+        `<a href="#${key}" ${key === name ? 'aria-current="page"' : ""}>${title}</a>`).join("");
+      const svg = await (await fetch(`docs/mockups/${name}.svg`)).text();
+      const box = document.getElementById("screen");
+      box.className = phone ? "screen phone" : "screen";
+      box.innerHTML = svg + screens[name][1].map(([x, y, w, h, target, label]) =>
+        `<a href="#${target}" aria-label="${label}" style="left:${x / width * 100}%;top:${y / height * 100}%;width:${w / width * 100}%;height:${h / height * 100}%"></a>`).join("");
+      box.querySelector("svg").setAttribute("role", "img");
+      box.querySelector("svg").setAttribute("aria-label", screens[name][0] + " mock screen");
+    }
+    addEventListener("hashchange", show);
+    show();
+  </script>
+</body>
+</html>
