@@ -5,6 +5,14 @@ orders on a live screen, and lets the administrator manage the menu.
 
 Course: SE282 Software Requirement Engineering, Assignment 03, Section W2
 
+**Website:** https://muzamil7-tech.github.io/management/
+
+The website is a browser demo with the same screens and rules. It saves data in the visitor's
+browser, because GitHub Pages cannot run Python or SQLite. The full application with the
+database is described below.
+
+**Clickable mock screens:** https://muzamil7-tech.github.io/management/prototype.html
+
 ## Team
 
 - M Muzamil Khalil
@@ -48,6 +56,9 @@ seed.sql          Sample menu
 templates/        HTML pages
 static/           Stylesheet
 tests/            Automated tests
+index.html        Website: browser demo
+prototype.html    Website: clickable mock screens
+web/              Script and styles for the website (qrcode.js is an MIT-licensed library)
 docs/mockups/     Mock screens (SVG, can be imported into Figma)
 ```
 
