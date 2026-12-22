@@ -1,0 +1,14 @@
+/* Additions for the GitHub Pages demo. The main styles are in static/style.css. */
+footer { max-width: 1200px; margin: 0 auto; padding: 16px 28px 32px; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; gap: 12px 24px; justify-content: space-between; align-items: center; color: var(--muted); font-size: 14px; }
+footer a, main > p a { color: var(--green); }
+nav { flex-wrap: wrap; }
+
+.flow { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0; }
+.flow a { padding: 6px 12px; border: 1px solid var(--line); border-radius: 6px; background: #fff; color: var(--ink); text-decoration: none; }
+.flow a[aria-current] { background: var(--ink); border-color: var(--ink); color: #fff; }
+.screen { position: relative; margin: 0 auto; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+.screen.phone { max-width: 390px; }
+.screen svg { display: block; width: 100%; height: auto; }
+.screen svg text { font-family: Inter, "Segoe UI", system-ui, sans-serif; }
+.screen a { position: absolute; border-radius: 8px; }
+.screen a:hover { background: rgba(224, 162, 60, .25); }
