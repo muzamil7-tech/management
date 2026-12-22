@@ -1,0 +1,74 @@
+{% extends "base.html" %}
+{% block title %}Order food{% endblock %}
+{% macro error(name) %}{% if errors[name] %}<small class="error">{{ errors[name] }}</small>{% endif %}{% endmacro %}
+{% block content %}
+<h1>Today's menu</h1>
+<div class="tabs" role="group" aria-label="Filter by category">
+  <button type="button" data-category="" aria-pressed="true">All</button>
+  {% for c in categories %}<button type="button" data-category="{{ c }}" aria-pressed="false">{{ c }}</button>{% endfor %}
+</div>
+
+<form method="post" action="{{ url_for('place_order') }}" class="split" novalidate>
+  <section class="cards">
+    {% for item in items %}
+    {% set sold_out = not item.available or item.stock == 0 %}
+    <article class="card {{ 'sold-out' if sold_out }}" data-category="{{ item.category }}">
+      <div>
+        <h2>{{ item.name }}</h2>
+        <p>{{ item.category }} · {{ 'Out of stock' if sold_out else item.stock ~ ' left' }}</p>
+      </div>
+      <strong>Rs {{ item.price }}</strong>
+      <input type="number" name="qty_{{ item.id }}" min="0" max="10" data-price="{{ item.price }}"
+             value="{{ form.get('qty_%d' % item.id, 0) if not sold_out else 0 }}"
+             aria-label="Quantity of {{ item.name }}" {{ 'disabled' if sold_out }}>
+    </article>
+    {% endfor %}
+  </section>
+
+  <section class="panel">
+    <h2>Your order</h2>
+    {{ error('cart') }}
+    <label>UMT student ID
+      <input name="student_id" value="{{ form.get('student_id', '') }}" placeholder="S2025065000" autocomplete="off">
+      {{ error('student_id') }}</label>
+    <label>Name
+      <input name="student_name" value="{{ form.get('student_name', '') }}" autocomplete="off">
+      {{ error('student_name') }}</label>
+    <label>Pickup time
+      <select name="pickup_time">
+        <option value="">{{ 'Choose a time' if slots else 'The canteen is closed' }}</option>
+        {% for s in slots %}<option value="{{ s }}" {{ 'selected' if s == form.get('pickup_time') }}>{{ s | clock }}</option>{% endfor %}
+      </select>
+      {{ error('pickup_time') }}</label>
+    <label>Payment method
+      <select name="payment_method">
+        {% for p in payment_methods %}<option {{ 'selected' if p == form.get('payment_method') }}>{{ p }}</option>{% endfor %}
+      </select>
+      {{ error('payment_method') }}</label>
+    <label>Note for the kitchen (optional)
+      <input name="note" maxlength="100" value="{{ form.get('note', '') }}">
+      {{ error('note') }}</label>
+    <p class="total">Total <strong>Rs <span id="total">0</span></strong></p>
+    <button class="primary">Place order</button>
+  </section>
+</form>
+
+<script>
+  const quantities = document.querySelectorAll("input[data-price]");
+  function showTotal() {
+    let total = 0;
+    quantities.forEach(q => { total += (Number(q.value) || 0) * Number(q.dataset.price); });
+    document.getElementById("total").textContent = total;
+  }
+  quantities.forEach(q => q.addEventListener("input", showTotal));
+  showTotal();
+
+  const tabs = document.querySelectorAll(".tabs button");
+  tabs.forEach(tab => tab.addEventListener("click", () => {
+    tabs.forEach(t => t.setAttribute("aria-pressed", String(t === tab)));
+    document.querySelectorAll(".card").forEach(card => {
+      card.hidden = tab.dataset.category !== "" && card.dataset.category !== tab.dataset.category;
+    });
+  }));
+</script>
+{% endblock %}

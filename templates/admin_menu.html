@@ -1,0 +1,49 @@
+{% extends "base.html" %}
+{% block title %}Manage menu{% endblock %}
+{% macro error(name) %}{% if errors[name] %}<small class="error">{{ errors[name] }}</small>{% endif %}{% endmacro %}
+{% block content %}
+<h1>Manage menu</h1>
+<div class="split">
+  <section class="panel">
+    <table>
+      <thead><tr><th>Item</th><th>Category</th><th class="num">Price</th><th class="num">Stock</th><th>Status</th><th></th></tr></thead>
+      <tbody>
+        {% for item in items %}
+        <tr>
+          <td><strong>{{ item.name }}</strong></td>
+          <td>{{ item.category }}</td>
+          <td class="num">Rs {{ item.price }}</td>
+          <td class="num">{{ item.stock }}</td>
+          <td>{{ 'Hidden' if not item.available else 'Out of stock' if item.stock == 0 else 'On sale' }}</td>
+          <td class="actions">
+            <a href="{{ url_for('edit_item', item_id=item.id) }}">Edit</a>
+            <form method="post" action="{{ url_for('delete_item', item_id=item.id) }}"
+                  onsubmit="return confirm('Delete this item from the menu?')">
+              <button class="link">Delete</button>
+            </form>
+          </td>
+        </tr>
+        {% else %}
+        <tr><td colspan="6">The menu is empty. Add the first item.</td></tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </section>
+
+  <form method="post" class="panel" novalidate
+        action="{{ url_for('edit_item', item_id=editing.id) if editing else url_for('add_item') }}">
+    <h2>{{ 'Edit ' ~ editing.name if editing else 'Add an item' }}</h2>
+    <label>Name <input name="name" value="{{ form['name'] }}">{{ error('name') }}</label>
+    <label>Category
+      <select name="category">
+        <option value="">Choose a category</option>
+        {% for c in categories %}<option {{ 'selected' if c == form['category'] }}>{{ c }}</option>{% endfor %}
+      </select>{{ error('category') }}</label>
+    <label>Price (PKR) <input name="price" inputmode="numeric" value="{{ form['price'] }}">{{ error('price') }}</label>
+    <label>Portions in stock <input name="stock" inputmode="numeric" value="{{ form['stock'] }}">{{ error('stock') }}</label>
+    <label class="check"><input type="checkbox" name="available" value="1" {{ 'checked' if form['available'] }}> Show on student menu</label>
+    <button class="primary">{{ 'Save changes' if editing else 'Add item' }}</button>
+    {% if editing %}<a href="{{ url_for('admin_menu') }}">Cancel</a>{% endif %}
+  </form>
+</div>
+{% endblock %}

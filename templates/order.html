@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block title %}Token {{ order.token }}{% endblock %}
+{% block content %}
+<section class="panel ticket">
+  <p class="status {{ order.status | lower }}">{{ order.status }}</p>
+  <p>Pickup token</p>
+  <p class="token">{{ order.token }}</p>
+  {% if order.status not in ('Claimed', 'Cancelled') %}
+  <div class="qr" role="img" aria-label="QR code for token {{ order.token }}">{{ qr | safe }}</div>
+  <p>Show this at the counter at <strong>{{ order.pickup_time | clock }}</strong>.</p>
+  {% endif %}
+  <table>
+    {% for line in lines %}
+    <tr><td>{{ line.quantity }} × {{ line.item_name }}</td><td class="num">Rs {{ line.unit_price * line.quantity }}</td></tr>
+    {% endfor %}
+    <tr class="sum"><td>Total ({{ order.payment_method }})</td><td class="num">Rs {{ order.total }}</td></tr>
+  </table>
+  <p>{{ order.student_name }} · {{ order.student_id }}</p>
+  {% if order.status == 'Pending' %}
+  <form method="post" action="{{ url_for('cancel_order', code=order.pickup_code) }}">
+    <button class="danger">Cancel order</button>
+  </form>
+  {% endif %}
+</section>
+{% endblock %}

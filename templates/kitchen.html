@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+{% block title %}Kitchen{% endblock %}
+{% block content %}
+<div class="heading">
+  <h1>Kitchen display</h1>
+  <form method="post" action="{{ url_for('claim') }}" class="inline">
+    <label for="token">Hand over token</label>
+    <input id="token" name="token" placeholder="Scan QR or type token" autocomplete="off" required>
+    <button class="primary">Hand over</button>
+  </form>
+</div>
+<div class="board">
+  {% for status, orders in columns %}
+  <section>
+    <h2>{{ status }} <span>{{ orders | length }}</span></h2>
+    {% for o in orders %}
+    <article class="order {{ status | lower }}">
+      <p class="order-top"><strong>#{{ o.token }}</strong><span>{{ o.pickup_time | clock }}</span></p>
+      <ul>{% for line in o.lines %}<li><b>{{ line.quantity }} ×</b> {{ line.item_name }}</li>{% endfor %}</ul>
+      {% if o.note %}<p class="note">{{ o.note }}</p>{% endif %}
+      {% if status != 'Ready' %}
+      <form method="post" action="{{ url_for('advance', order_id=o.id) }}">
+        <button class="primary">{{ 'Start preparing' if status == 'Pending' else 'Mark ready' }}</button>
+      </form>
+      {% endif %}
+    </article>
+    {% else %}
+    <p class="empty">No {{ status | lower }} orders</p>
+    {% endfor %}
+  </section>
+  {% endfor %}
+</div>
+<script>
+  // Refresh every 10 seconds, but never while the cashier is typing a token.
+  setInterval(() => { if (!document.getElementById("token").value) location.reload(); }, 10000);
+</script>
+{% endblock %}
