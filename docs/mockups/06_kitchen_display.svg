@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800">
+<rect x="0" y="0" width="1280" height="800" rx="0" fill="#F6F7F4"/>
+<rect x="0" y="0" width="1280" height="64" rx="0" fill="#1F6B4A"/>
+<text x="32" y="41" font-family="Inter" font-size="22" font-weight="700" fill="#FFFFFF" text-anchor="start">CCMS</text>
+<text x="104" y="40" font-family="Inter" font-size="15" font-weight="400" fill="#FFFFFF" text-anchor="start">Campus Canteen</text>
+<rect x="260" y="14" width="84" height="36" rx="6" fill="#4A8469"/>
+<text x="302.0" y="38" font-family="Inter" font-size="16" font-weight="400" fill="#FFFFFF" text-anchor="middle">Kitchen</text>
+<text x="421.0" y="38" font-family="Inter" font-size="16" font-weight="400" fill="#FFFFFF" text-anchor="middle">Manage menu</text>
+<text x="540.0" y="38" font-family="Inter" font-size="16" font-weight="400" fill="#FFFFFF" text-anchor="middle">Reports</text>
+<text x="32" y="116" font-family="Inter" font-size="28" font-weight="700" fill="#1C2B24" text-anchor="start">Kitchen display</text>
+<text x="800" y="112" font-family="Inter" font-size="15" font-weight="600" fill="#1C2B24" text-anchor="end">Hand over token</text>
+<rect x="816" y="86" width="290" height="44" rx="6" fill="#FFFFFF" stroke="#97A39C"/>
+<text x="830" y="114" font-family="Inter" font-size="16" font-weight="400" fill="#5B6B63" text-anchor="start">Scan QR or type token</text>
+<rect x="1118" y="86" width="130" height="44" rx="8" fill="#1F6B4A"/>
+<text x="1183.0" y="113.6" font-family="Inter" font-size="16" font-weight="600" fill="#FFFFFF" text-anchor="middle">Hand over</text>
+<text x="32" y="174" font-family="Inter" font-size="19" font-weight="700" fill="#1C2B24" text-anchor="start">Pending</text>
+<text x="114" y="174" font-family="Inter" font-size="19" font-weight="400" fill="#5B6B63" text-anchor="start">2</text>
+<rect x="32" y="192" width="392" height="204" rx="10" fill="#FFFFFF" stroke="#D9DED8"/>
+<text x="50" y="228" font-family="Inter" font-size="21" font-weight="700" fill="#1C2B24" text-anchor="start">#6583</text>
+<text x="406" y="228" font-family="Inter" font-size="21" font-weight="400" fill="#1C2B24" text-anchor="end">1:30 PM</text>
+<text x="50" y="264" font-family="Inter" font-size="17" font-weight="400" fill="#1C2B24" text-anchor="start">1 × Daal Chawal</text>
+<text x="50" y="292" font-family="Inter" font-size="17" font-weight="400" fill="#1C2B24" text-anchor="start">1 × Chai</text>
+<text x="50" y="320" font-family="Inter" font-size="15" font-weight="600" fill="#8A4B08" text-anchor="start">Less spicy</text>
+<rect x="50" y="336" width="356" height="44" rx="8" fill="#1F6B4A"/>
+<text x="228.0" y="363.6" font-family="Inter" font-size="16" font-weight="600" fill="#FFFFFF" text-anchor="middle">Start preparing</text>
+<rect x="32" y="412" width="392" height="178" rx="10" fill="#FFFFFF" stroke="#D9DED8"/>
+<text x="50" y="448" font-family="Inter" font-size="21" font-weight="700" fill="#1C2B24" text-anchor="start">#1675</text>
+<text x="406" y="448" font-family="Inter" font-size="21" font-weight="400" fill="#1C2B24" text-anchor="end">1:45 PM</text>
+<text x="50" y="484" font-family="Inter" font-size="17" font-weight="400" fill="#1C2B24" text-anchor="start">3 × Samosa (2 pcs)</text>
+<text x="50" y="512" font-family="Inter" font-size="17" font-weight="400" fill="#1C2B24" text-anchor="start">3 × Chai</text>
+<rect x="50" y="530" width="356" height="44" rx="8" fill="#1F6B4A"/>
+<text x="228.0" y="557.6" font-family="Inter" font-size="16" font-weight="600" fill="#FFFFFF" text-anchor="middle">Start preparing</text>
+<text x="444" y="174" font-family="Inter" font-size="19" font-weight="700" fill="#1C2B24" text-anchor="start">Preparing</text>
+<text x="544" y="174" font-family="Inter" font-size="19" font-weight="400" fill="#5B6B63" text-anchor="start">1</text>
+<rect x="444" y="192" width="392" height="178" rx="10" fill="#FCF0DC" stroke="#D9DED8"/>
+<text x="462" y="228" font-family="Inter" font-size="21" font-weight="700" fill="#1C2B24" text-anchor="start">#4827</text>
+<text x="818" y="228" font-family="Inter" font-size="21" font-weight="400" fill="#1C2B24" text-anchor="end">1:15 PM</text>
+<text x="462" y="264" font-family="Inter" font-size="17" font-weight="400" fill="#1C2B24" text-anchor="start">1 × Chicken Biryani</text>
+<text x="462" y="292" font-family="Inter" font-size="17" font-weight="400" fill="#1C2B24" text-anchor="start">1 × Fries</text>
+<rect x="462" y="310" width="356" height="44" rx="8" fill="#1F6B4A"/>
+<text x="640.0" y="337.6" font-family="Inter" font-size="16" font-weight="600" fill="#FFFFFF" text-anchor="middle">Mark ready</text>
+<text x="856" y="174" font-family="Inter" font-size="19" font-weight="700" fill="#1C2B24" text-anchor="start">Ready</text>
+<text x="918" y="174" font-family="Inter" font-size="19" font-weight="400" fill="#5B6B63" text-anchor="start">1</text>
+<rect x="856" y="192" width="392" height="126" rx="10" fill="#E8F1EC" stroke="#D9DED8"/>
+<text x="874" y="228" font-family="Inter" font-size="21" font-weight="700" fill="#1C2B24" text-anchor="start">#4939</text>
+<text x="1230" y="228" font-family="Inter" font-size="21" font-weight="400" fill="#1C2B24" text-anchor="end">1:00 PM</text>
+<text x="874" y="264" font-family="Inter" font-size="17" font-weight="400" fill="#1C2B24" text-anchor="start">2 × Chicken Biryani</text>
+<text x="874" y="292" font-family="Inter" font-size="17" font-weight="400" fill="#1C2B24" text-anchor="start">2 × Mineral Water</text>
+</svg>

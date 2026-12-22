@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844">
+<rect x="0" y="0" width="390" height="844" rx="0" fill="#F6F7F4"/>
+<rect x="0" y="0" width="390" height="100" rx="0" fill="#1F6B4A"/>
+<text x="20" y="76" font-family="Inter" font-size="22" font-weight="700" fill="#FFFFFF" text-anchor="start">Wallet</text>
+<rect x="20" y="120" width="350" height="120" rx="10" fill="#E8F1EC"/>
+<text x="38" y="158" font-family="Inter" font-size="16" font-weight="400" fill="#1C2B24" text-anchor="start">Balance</text>
+<text x="38" y="210" font-family="Inter" font-size="40" font-weight="700" fill="#1C2B24" text-anchor="start">Rs 1,250</text>
+<text x="20" y="280" font-family="Inter" font-size="17" font-weight="700" fill="#1C2B24" text-anchor="start">Add money</text>
+<rect x="20" y="296" width="112" height="44" rx="6" fill="#FFFFFF" stroke="#D9DED8"/>
+<text x="76" y="323" font-family="Inter" font-size="15" font-weight="400" fill="#1C2B24" text-anchor="middle">Rs 500</text>
+<rect x="139" y="296" width="112" height="44" rx="6" fill="#1F6B4A"/>
+<text x="195" y="323" font-family="Inter" font-size="15" font-weight="600" fill="#FFFFFF" text-anchor="middle">Rs 1,000</text>
+<rect x="258" y="296" width="112" height="44" rx="6" fill="#FFFFFF" stroke="#D9DED8"/>
+<text x="314" y="323" font-family="Inter" font-size="15" font-weight="400" fill="#1C2B24" text-anchor="middle">Rs 2,000</text>
+<rect x="20" y="356" width="170" height="48" rx="8" fill="#FFFFFF" stroke="#1F6B4A"/>
+<text x="105.0" y="385.6" font-family="Inter" font-size="16" font-weight="600" fill="#1F6B4A" text-anchor="middle">JazzCash</text>
+<rect x="200" y="356" width="170" height="48" rx="8" fill="#FFFFFF" stroke="#1F6B4A"/>
+<text x="285.0" y="385.6" font-family="Inter" font-size="16" font-weight="600" fill="#1F6B4A" text-anchor="middle">EasyPaisa</text>
+<text x="20" y="448" font-family="Inter" font-size="17" font-weight="700" fill="#1C2B24" text-anchor="start">History</text>
+<text x="20" y="484" font-family="Inter" font-size="16" font-weight="600" fill="#1C2B24" text-anchor="start">Order 4827</text>
+<text x="20" y="506" font-family="Inter" font-size="14" font-weight="400" fill="#5B6B63" text-anchor="start">Today, 12:20 PM</text>
+<text x="370" y="494" font-family="Inter" font-size="16" font-weight="600" fill="#1C2B24" text-anchor="end">− Rs 430</text>
+<line x1="20" y1="522" x2="370" y2="522" stroke="#D9DED8" stroke-width="1"/>
+<text x="20" y="550" font-family="Inter" font-size="16" font-weight="600" fill="#1C2B24" text-anchor="start">JazzCash top-up</text>
+<text x="20" y="572" font-family="Inter" font-size="14" font-weight="400" fill="#5B6B63" text-anchor="start">Today, 9:05 AM</text>
+<text x="370" y="560" font-family="Inter" font-size="16" font-weight="600" fill="#1F6B4A" text-anchor="end">+ Rs 1,000</text>
+<line x1="20" y1="588" x2="370" y2="588" stroke="#D9DED8" stroke-width="1"/>
+<text x="20" y="616" font-family="Inter" font-size="16" font-weight="600" fill="#1C2B24" text-anchor="start">Order 3316</text>
+<text x="20" y="638" font-family="Inter" font-size="14" font-weight="400" fill="#5B6B63" text-anchor="start">Yesterday, 1:30 PM</text>
+<text x="370" y="626" font-family="Inter" font-size="16" font-weight="600" fill="#1C2B24" text-anchor="end">− Rs 240</text>
+<line x1="20" y1="654" x2="370" y2="654" stroke="#D9DED8" stroke-width="1"/>
+<text x="20" y="682" font-family="Inter" font-size="16" font-weight="600" fill="#1C2B24" text-anchor="start">Refund, order 2954</text>
+<text x="20" y="704" font-family="Inter" font-size="14" font-weight="400" fill="#5B6B63" text-anchor="start">Monday, 11:40 AM</text>
+<text x="370" y="692" font-family="Inter" font-size="16" font-weight="600" fill="#1F6B4A" text-anchor="end">+ Rs 180</text>
+<line x1="20" y1="720" x2="370" y2="720" stroke="#D9DED8" stroke-width="1"/>
+<rect x="0" y="780" width="390" height="64" rx="0" fill="#FFFFFF"/>
+<line x1="0" y1="780" x2="390" y2="780" stroke="#D9DED8" stroke-width="1"/>
+<text x="65" y="818" font-family="Inter" font-size="15" font-weight="400" fill="#5B6B63" text-anchor="middle">Menu</text>
+<text x="195" y="818" font-family="Inter" font-size="15" font-weight="400" fill="#5B6B63" text-anchor="middle">Orders</text>
+<text x="325" y="818" font-family="Inter" font-size="15" font-weight="700" fill="#1F6B4A" text-anchor="middle">Wallet</text>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844">
+<rect x="0" y="0" width="390" height="844" rx="0" fill="#F6F7F4"/>
+<rect x="0" y="0" width="390" height="100" rx="0" fill="#1F6B4A"/>
+<text x="20" y="76" font-family="Inter" font-size="22" font-weight="700" fill="#FFFFFF" text-anchor="start">Today&#x27;s menu</text>
+<rect x="20" y="118" width="84" height="36" rx="6" fill="#FFFFFF" stroke="#D9DED8"/>
+<text x="62.0" y="141" font-family="Inter" font-size="14" font-weight="400" fill="#1C2B24" text-anchor="middle">Breakfast</text>
+<rect x="112" y="118" width="64" height="36" rx="6" fill="#1C2B24"/>
+<text x="144.0" y="141" font-family="Inter" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle">Lunch</text>
+<rect x="184" y="118" width="72" height="36" rx="6" fill="#FFFFFF" stroke="#D9DED8"/>
+<text x="220.0" y="141" font-family="Inter" font-size="14" font-weight="400" fill="#1C2B24" text-anchor="middle">Snacks</text>
+<rect x="264" y="118" width="70" height="36" rx="6" fill="#FFFFFF" stroke="#D9DED8"/>
+<text x="299.0" y="141" font-family="Inter" font-size="14" font-weight="400" fill="#1C2B24" text-anchor="middle">Drinks</text>
+<rect x="20" y="176" width="350" height="106" rx="10" fill="#FFFFFF" stroke="#D9DED8"/>
+<text x="36" y="210" font-family="Inter" font-size="18" font-weight="700" fill="#1C2B24" text-anchor="start">Chicken Biryani</text>
+<text x="36" y="234" font-family="Inter" font-size="14" font-weight="400" fill="#5B6B63" text-anchor="start">37 left</text>
+<text x="36" y="264" font-family="Inter" font-size="16" font-weight="700" fill="#1C2B24" text-anchor="start">Rs 280</text>
+<rect x="246" y="234" width="34" height="34" rx="8" fill="#FFFFFF" stroke="#1F6B4A"/>
+<text x="263.0" y="257.3" font-family="Inter" font-size="18" font-weight="600" fill="#1F6B4A" text-anchor="middle">−</text>
+<text x="300" y="257" font-family="Inter" font-size="17" font-weight="700" fill="#1C2B24" text-anchor="middle">1</text>
+<rect x="320" y="234" width="34" height="34" rx="8" fill="#1F6B4A"/>
+<text x="337.0" y="257.3" font-family="Inter" font-size="18" font-weight="600" fill="#FFFFFF" text-anchor="middle">+</text>
+<rect x="20" y="298" width="350" height="106" rx="10" fill="#FFFFFF" stroke="#D9DED8"/>
+<text x="36" y="332" font-family="Inter" font-size="18" font-weight="700" fill="#1C2B24" text-anchor="start">Daal Chawal</text>
+<text x="36" y="356" font-family="Inter" font-size="14" font-weight="400" fill="#5B6B63" text-anchor="start">29 left</text>
+<text x="36" y="386" font-family="Inter" font-size="16" font-weight="700" fill="#1C2B24" text-anchor="start">Rs 180</text>
+<rect x="274" y="356" width="80" height="34" rx="8" fill="#FFFFFF" stroke="#1F6B4A"/>
+<text x="314.0" y="378.25" font-family="Inter" font-size="15" font-weight="600" fill="#1F6B4A" text-anchor="middle">Add</text>
+<rect x="20" y="420" width="350" height="106" rx="10" fill="#ECEEEB" stroke="#D9DED8"/>
+<text x="36" y="454" font-family="Inter" font-size="18" font-weight="700" fill="#5B6B63" text-anchor="start">Chicken Karahi</text>
+<text x="36" y="478" font-family="Inter" font-size="14" font-weight="400" fill="#5B6B63" text-anchor="start">Out of stock</text>
+<text x="36" y="508" font-family="Inter" font-size="16" font-weight="700" fill="#5B6B63" text-anchor="start">Rs 350</text>
+<rect x="20" y="706" width="350" height="56" rx="8" fill="#1F6B4A"/>
+<text x="38" y="740" font-family="Inter" font-size="16" font-weight="600" fill="#FFFFFF" text-anchor="start">2 items · Rs 430</text>
+<text x="352" y="740" font-family="Inter" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="end">Checkout</text>
+<rect x="0" y="780" width="390" height="64" rx="0" fill="#FFFFFF"/>
+<line x1="0" y1="780" x2="390" y2="780" stroke="#D9DED8" stroke-width="1"/>
+<text x="65" y="818" font-family="Inter" font-size="15" font-weight="700" fill="#1F6B4A" text-anchor="middle">Menu</text>
+<text x="195" y="818" font-family="Inter" font-size="15" font-weight="400" fill="#5B6B63" text-anchor="middle">Orders</text>
+<text x="325" y="818" font-family="Inter" font-size="15" font-weight="400" fill="#5B6B63" text-anchor="middle">Wallet</text>
+</svg>

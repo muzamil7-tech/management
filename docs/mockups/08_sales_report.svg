@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800">
+<rect x="0" y="0" width="1280" height="800" rx="0" fill="#F6F7F4"/>
+<rect x="0" y="0" width="1280" height="64" rx="0" fill="#1F6B4A"/>
+<text x="32" y="41" font-family="Inter" font-size="22" font-weight="700" fill="#FFFFFF" text-anchor="start">CCMS</text>
+<text x="104" y="40" font-family="Inter" font-size="15" font-weight="400" fill="#FFFFFF" text-anchor="start">Campus Canteen</text>
+<text x="302.0" y="38" font-family="Inter" font-size="16" font-weight="400" fill="#FFFFFF" text-anchor="middle">Kitchen</text>
+<text x="421.0" y="38" font-family="Inter" font-size="16" font-weight="400" fill="#FFFFFF" text-anchor="middle">Manage menu</text>
+<rect x="498" y="14" width="84" height="36" rx="6" fill="#4A8469"/>
+<text x="540.0" y="38" font-family="Inter" font-size="16" font-weight="400" fill="#FFFFFF" text-anchor="middle">Reports</text>
+<text x="32" y="116" font-family="Inter" font-size="28" font-weight="700" fill="#1C2B24" text-anchor="start">Daily sales, 21 December 2026</text>
+<rect x="1000" y="86" width="118" height="44" rx="8" fill="#FFFFFF" stroke="#1F6B4A"/>
+<text x="1059.0" y="113.25" font-family="Inter" font-size="15" font-weight="600" fill="#1F6B4A" text-anchor="middle">Export Excel</text>
+<rect x="1130" y="86" width="118" height="44" rx="8" fill="#FFFFFF" stroke="#1F6B4A"/>
+<text x="1189.0" y="113.25" font-family="Inter" font-size="15" font-weight="600" fill="#1F6B4A" text-anchor="middle">Export PDF</text>
+<rect x="32" y="140" width="1216" height="96" rx="10" fill="#FFFFFF" stroke="#D9DED8"/>
+<text x="56" y="172" font-family="Inter" font-size="15" font-weight="400" fill="#5B6B63" text-anchor="start">Total sales</text>
+<text x="56" y="212" font-family="Inter" font-size="30" font-weight="700" fill="#1C2B24" text-anchor="start">Rs 46,200</text>
+<text x="360" y="172" font-family="Inter" font-size="15" font-weight="400" fill="#5B6B63" text-anchor="start">Orders</text>
+<text x="360" y="212" font-family="Inter" font-size="30" font-weight="700" fill="#1C2B24" text-anchor="start">168</text>
+<text x="664" y="172" font-family="Inter" font-size="15" font-weight="400" fill="#5B6B63" text-anchor="start">Digital payments</text>
+<text x="664" y="212" font-family="Inter" font-size="30" font-weight="700" fill="#1C2B24" text-anchor="start">64%</text>
+<text x="968" y="172" font-family="Inter" font-size="15" font-weight="400" fill="#5B6B63" text-anchor="start">Cash payments</text>
+<text x="968" y="212" font-family="Inter" font-size="30" font-weight="700" fill="#1C2B24" text-anchor="start">36%</text>
+<rect x="32" y="256" width="760" height="504" rx="10" fill="#FFFFFF" stroke="#D9DED8"/>
+<text x="56" y="296" font-family="Inter" font-size="19" font-weight="700" fill="#1C2B24" text-anchor="start">Sales by category</text>
+<text x="56" y="340" font-family="Inter" font-size="17" font-weight="600" fill="#1C2B24" text-anchor="start">Lunch</text>
+<text x="768" y="340" font-family="Inter" font-size="17" font-weight="400" fill="#1C2B24" text-anchor="end">Rs 24,800</text>
+<rect x="56" y="354" width="712" height="22" rx="4" fill="#F6F7F4"/>
+<rect x="56" y="354" width="712" height="22" rx="4" fill="#1F6B4A"/>
+<text x="56" y="438" font-family="Inter" font-size="17" font-weight="600" fill="#1C2B24" text-anchor="start">Snacks</text>
+<text x="768" y="438" font-family="Inter" font-size="17" font-weight="400" fill="#1C2B24" text-anchor="end">Rs 11,300</text>
+<rect x="56" y="452" width="712" height="22" rx="4" fill="#F6F7F4"/>
+<rect x="56" y="452" width="324" height="22" rx="4" fill="#1F6B4A"/>
+<text x="56" y="536" font-family="Inter" font-size="17" font-weight="600" fill="#1C2B24" text-anchor="start">Breakfast</text>
+<text x="768" y="536" font-family="Inter" font-size="17" font-weight="400" fill="#1C2B24" text-anchor="end">Rs 6,300</text>
+<rect x="56" y="550" width="712" height="22" rx="4" fill="#F6F7F4"/>
+<rect x="56" y="550" width="181" height="22" rx="4" fill="#1F6B4A"/>
+<text x="56" y="634" font-family="Inter" font-size="17" font-weight="600" fill="#1C2B24" text-anchor="start">Drinks</text>
+<text x="768" y="634" font-family="Inter" font-size="17" font-weight="400" fill="#1C2B24" text-anchor="end">Rs 3,800</text>
+<rect x="56" y="648" width="712" height="22" rx="4" fill="#F6F7F4"/>
+<rect x="56" y="648" width="109" height="22" rx="4" fill="#1F6B4A"/>
+<rect x="812" y="256" width="436" height="504" rx="10" fill="#FFFFFF" stroke="#D9DED8"/>
+<text x="836" y="296" font-family="Inter" font-size="19" font-weight="700" fill="#1C2B24" text-anchor="start">Low stock</text>
+<text x="836" y="340" font-family="Inter" font-size="17" font-weight="600" fill="#1C2B24" text-anchor="start">Chicken Karahi</text>
+<text x="1224" y="340" font-family="Inter" font-size="17" font-weight="400" fill="#B3261E" text-anchor="end">0 portions</text>
+<line x1="836" y1="360" x2="1224" y2="360" stroke="#D9DED8" stroke-width="1"/>
+<text x="836" y="392" font-family="Inter" font-size="17" font-weight="600" fill="#1C2B24" text-anchor="start">Zinger Burger</text>
+<text x="1224" y="392" font-family="Inter" font-size="17" font-weight="400" fill="#1C2B24" text-anchor="end">4 portions</text>
+<line x1="836" y1="412" x2="1224" y2="412" stroke="#D9DED8" stroke-width="1"/>
+<text x="836" y="444" font-family="Inter" font-size="17" font-weight="600" fill="#1C2B24" text-anchor="start">Halwa Puri</text>
+<text x="1224" y="444" font-family="Inter" font-size="17" font-weight="400" fill="#1C2B24" text-anchor="end">5 portions</text>
+<line x1="836" y1="464" x2="1224" y2="464" stroke="#D9DED8" stroke-width="1"/>
+<text x="836" y="734" font-family="Inter" font-size="14" font-weight="400" fill="#5B6B63" text-anchor="start">Sample data for design purposes</text>
+</svg>

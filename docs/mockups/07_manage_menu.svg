@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800">
+<rect x="0" y="0" width="1280" height="800" rx="0" fill="#F6F7F4"/>
+<rect x="0" y="0" width="1280" height="64" rx="0" fill="#1F6B4A"/>
+<text x="32" y="41" font-family="Inter" font-size="22" font-weight="700" fill="#FFFFFF" text-anchor="start">CCMS</text>
+<text x="104" y="40" font-family="Inter" font-size="15" font-weight="400" fill="#FFFFFF" text-anchor="start">Campus Canteen</text>
+<text x="302.0" y="38" font-family="Inter" font-size="16" font-weight="400" fill="#FFFFFF" text-anchor="middle">Kitchen</text>
+<rect x="360" y="14" width="122" height="36" rx="6" fill="#4A8469"/>
+<text x="421.0" y="38" font-family="Inter" font-size="16" font-weight="400" fill="#FFFFFF" text-anchor="middle">Manage menu</text>
+<text x="540.0" y="38" font-family="Inter" font-size="16" font-weight="400" fill="#FFFFFF" text-anchor="middle">Reports</text>
+<text x="32" y="116" font-family="Inter" font-size="28" font-weight="700" fill="#1C2B24" text-anchor="start">Manage menu</text>
+<rect x="32" y="140" width="840" height="620" rx="10" fill="#FFFFFF" stroke="#D9DED8"/>
+<text x="52" y="176" font-family="Inter" font-size="14" font-weight="700" fill="#5B6B63" text-anchor="start">Item</text>
+<text x="290" y="176" font-family="Inter" font-size="14" font-weight="700" fill="#5B6B63" text-anchor="start">Category</text>
+<text x="480" y="176" font-family="Inter" font-size="14" font-weight="700" fill="#5B6B63" text-anchor="end">Price</text>
+<text x="570" y="176" font-family="Inter" font-size="14" font-weight="700" fill="#5B6B63" text-anchor="end">Stock</text>
+<text x="600" y="176" font-family="Inter" font-size="14" font-weight="700" fill="#5B6B63" text-anchor="start">Status</text>
+<line x1="52" y1="192" x2="852" y2="192" stroke="#D9DED8" stroke-width="1"/>
+<text x="52" y="226" font-family="Inter" font-size="16" font-weight="700" fill="#1C2B24" text-anchor="start">Halwa Puri</text>
+<text x="290" y="226" font-family="Inter" font-size="16" font-weight="400" fill="#1C2B24" text-anchor="start">Breakfast</text>
+<text x="480" y="226" font-family="Inter" font-size="16" font-weight="400" fill="#1C2B24" text-anchor="end">Rs 180</text>
+<text x="570" y="226" font-family="Inter" font-size="16" font-weight="400" fill="#1C2B24" text-anchor="end">25</text>
+<text x="600" y="226" font-family="Inter" font-size="16" font-weight="400" fill="#1C2B24" text-anchor="start">On sale</text>
+<text x="780" y="226" font-family="Inter" font-size="16" font-weight="600" fill="#1F6B4A" text-anchor="end">Edit</text>
+<text x="852" y="226" font-family="Inter" font-size="16" font-weight="600" fill="#B3261E" text-anchor="end">Delete</text>
+<line x1="52" y1="246" x2="852" y2="246" stroke="#D9DED8" stroke-width="1"/>
+<text x="52" y="281" font-family="Inter" font-size="16" font-weight="700" fill="#1C2B24" text-anchor="start">Omelette Paratha</text>
+<text x="290" y="281" font-family="Inter" font-size="16" font-weight="400" fill="#1C2B24" text-anchor="start">Breakfast</text>
+<text x="480" y="281" font-family="Inter" font-size="16" font-weight="400" fill="#1C2B24" text-anchor="end">Rs 160</text>
+<text x="570" y="281" font-family="Inter" font-size="16" font-weight="400" fill="#1C2B24" text-anchor="end">20</text>
+<text x="600" y="281" font-family="Inter" font-size="16" font-weight="400" fill="#1C2B24" text-anchor="start">On sale</text>
+<text x="780" y="281" font-family="Inter" font-size="16" font-weight="600" fill="#1F6B4A" text-anchor="end">Edit</text>
+<text x="852" y="281" font-family="Inter" font-size="16" font-weight="600" fill="#B3261E" text-anchor="end">Delete</text>
+<line x1="52" y1="301" x2="852" y2="301" stroke="#D9DED8" stroke-width="1"/>
+<text x="52" y="336" font-family="Inter" font-size="16" font-weight="700" fill="#1C2B24" text-anchor="start">Chicken Biryani</text>
+<text x="290" y="336" font-family="Inter" font-size="16" font-weight="400" fill="#1C2B24" text-anchor="start">Lunch</text>
+<text x="480" y="336" font-family="Inter" font-size="16" font-weight="400" fill="#1C2B24" text-anchor="end">Rs 280</text>
+<text x="570" y="336" font-family="Inter" font-size="16" font-weight="400" fill="#1C2B24" text-anchor="end">37</text>
+<text x="600" y="336" font-family="Inter" font-size="16" font-weight="400" fill="#1C2B24" text-anchor="start">On sale</text>
+<text x="780" y="336" font-family="Inter" font-size="16" font-weight="600" fill="#1F6B4A" text-anchor="end">Edit</text>
+<text x="852" y="336" font-family="Inter" font-size="16" font-weight="600" fill="#B3261E" text-anchor="end">Delete</text>
+<line x1="52" y1="356" x2="852" y2="356" stroke="#D9DED8" stroke-width="1"/>
+<text x="52" y="391" font-family="Inter" font-size="16" font-weight="700" fill="#1C2B24" text-anchor="start">Chicken Karahi</text>
+<text x="290" y="391" font-family="Inter" font-size="16" font-weight="400" fill="#1C2B24" text-anchor="start">Lunch</text>
+<text x="480" y="391" font-family="Inter" font-size="16" font-weight="400" fill="#1C2B24" text-anchor="end">Rs 350</text>
+<text x="570" y="391" font-family="Inter" font-size="16" font-weight="400" fill="#1C2B24" text-anchor="end">0</text>
+<text x="600" y="391" font-family="Inter" font-size="16" font-weight="400" fill="#1C2B24" text-anchor="start">Out of stock</text>
+<text x="780" y="391" font-family="Inter" font-size="16" font-weight="600" fill="#1F6B4A" text-anchor="end">Edit</text>
+<text x="852" y="391" font-family="Inter" font-size="16" font-weight="600" fill="#B3261E" text-anchor="end">Delete</text>
+<line x1="52" y1="411" x2="852" y2="411" stroke="#D9DED8" stroke-width="1"/>
+<text x="52" y="446" font-family="Inter" font-size="16" font-weight="700" fill="#1C2B24" text-anchor="start">Daal Chawal</text>
+<text x="290" y="446" font-family="Inter" font-size="16" font-weight="400" fill="#1C2B24" text-anchor="start">Lunch</text>
+<text x="480" y="446" font-family="Inter" font-size="16" font-weight="400" fill="#1C2B24" text-anchor="end">Rs 180</text>
+<text x="570" y="446" font-family="Inter" font-size="16" font-weight="400" fill="#1C2B24" text-anchor="end">29</text>
+<text x="600" y="446" font-family="Inter" font-size="16" font-weight="400" fill="#1C2B24" text-anchor="start">On sale</text>
+<text x="780" y="446" font-family="Inter" font-size="16" font-weight="600" fill="#1F6B4A" text-anchor="end">Edit</text>
+<text x="852" y="446" font-family="Inter" font-size="16" font-weight="600" fill="#B3261E" text-anchor="end">Delete</text>
+<line x1="52" y1="466" x2="852" y2="466" stroke="#D9DED8" stroke-width="1"/>
+<text x="52" y="501" font-family="Inter" font-size="16" font-weight="700" fill="#1C2B24" text-anchor="start">Fries</text>
+<text x="290" y="501" font-family="Inter" font-size="16" font-weight="400" fill="#1C2B24" text-anchor="start">Snacks</text>
+<text x="480" y="501" font-family="Inter" font-size="16" font-weight="400" fill="#1C2B24" text-anchor="end">Rs 150</text>
+<text x="570" y="501" font-family="Inter" font-size="16" font-weight="400" fill="#1C2B24" text-anchor="end">33</text>
+<text x="600" y="501" font-family="Inter" font-size="16" font-weight="400" fill="#1C2B24" text-anchor="start">On sale</text>
+<text x="780" y="501" font-family="Inter" font-size="16" font-weight="600" fill="#1F6B4A" text-anchor="end">Edit</text>
+<text x="852" y="501" font-family="Inter" font-size="16" font-weight="600" fill="#B3261E" text-anchor="end">Delete</text>
+<line x1="52" y1="521" x2="852" y2="521" stroke="#D9DED8" stroke-width="1"/>
+<text x="52" y="556" font-family="Inter" font-size="16" font-weight="700" fill="#1C2B24" text-anchor="start">Samosa (2 pcs)</text>
+<text x="290" y="556" font-family="Inter" font-size="16" font-weight="400" fill="#1C2B24" text-anchor="start">Snacks</text>
+<text x="480" y="556" font-family="Inter" font-size="16" font-weight="400" fill="#1C2B24" text-anchor="end">Rs 80</text>
+<text x="570" y="556" font-family="Inter" font-size="16" font-weight="400" fill="#1C2B24" text-anchor="end">57</text>
+<text x="600" y="556" font-family="Inter" font-size="16" font-weight="400" fill="#1C2B24" text-anchor="start">On sale</text>
+<text x="780" y="556" font-family="Inter" font-size="16" font-weight="600" fill="#1F6B4A" text-anchor="end">Edit</text>
+<text x="852" y="556" font-family="Inter" font-size="16" font-weight="600" fill="#B3261E" text-anchor="end">Delete</text>
+<line x1="52" y1="576" x2="852" y2="576" stroke="#D9DED8" stroke-width="1"/>
+<text x="52" y="611" font-family="Inter" font-size="16" font-weight="700" fill="#1C2B24" text-anchor="start">Zinger Burger</text>
+<text x="290" y="611" font-family="Inter" font-size="16" font-weight="400" fill="#1C2B24" text-anchor="start">Snacks</text>
+<text x="480" y="611" font-family="Inter" font-size="16" font-weight="400" fill="#1C2B24" text-anchor="end">Rs 320</text>
+<text x="570" y="611" font-family="Inter" font-size="16" font-weight="400" fill="#1C2B24" text-anchor="end">17</text>
+<text x="600" y="611" font-family="Inter" font-size="16" font-weight="400" fill="#1C2B24" text-anchor="start">On sale</text>
+<text x="780" y="611" font-family="Inter" font-size="16" font-weight="600" fill="#1F6B4A" text-anchor="end">Edit</text>
+<text x="852" y="611" font-family="Inter" font-size="16" font-weight="600" fill="#B3261E" text-anchor="end">Delete</text>
+<line x1="52" y1="631" x2="852" y2="631" stroke="#D9DED8" stroke-width="1"/>
+<text x="52" y="666" font-family="Inter" font-size="16" font-weight="700" fill="#1C2B24" text-anchor="start">Chai</text>
+<text x="290" y="666" font-family="Inter" font-size="16" font-weight="400" fill="#1C2B24" text-anchor="start">Drinks</text>
+<text x="480" y="666" font-family="Inter" font-size="16" font-weight="400" fill="#1C2B24" text-anchor="end">Rs 60</text>
+<text x="570" y="666" font-family="Inter" font-size="16" font-weight="400" fill="#1C2B24" text-anchor="end">86</text>
+<text x="600" y="666" font-family="Inter" font-size="16" font-weight="400" fill="#1C2B24" text-anchor="start">On sale</text>
+<text x="780" y="666" font-family="Inter" font-size="16" font-weight="600" fill="#1F6B4A" text-anchor="end">Edit</text>
+<text x="852" y="666" font-family="Inter" font-size="16" font-weight="600" fill="#B3261E" text-anchor="end">Delete</text>
+<line x1="52" y1="686" x2="852" y2="686" stroke="#D9DED8" stroke-width="1"/>
+<text x="52" y="721" font-family="Inter" font-size="16" font-weight="700" fill="#1C2B24" text-anchor="start">Mineral Water</text>
+<text x="290" y="721" font-family="Inter" font-size="16" font-weight="400" fill="#1C2B24" text-anchor="start">Drinks</text>
+<text x="480" y="721" font-family="Inter" font-size="16" font-weight="400" fill="#1C2B24" text-anchor="end">Rs 70</text>
+<text x="570" y="721" font-family="Inter" font-size="16" font-weight="400" fill="#1C2B24" text-anchor="end">78</text>
+<text x="600" y="721" font-family="Inter" font-size="16" font-weight="400" fill="#1C2B24" text-anchor="start">On sale</text>
+<text x="780" y="721" font-family="Inter" font-size="16" font-weight="600" fill="#1F6B4A" text-anchor="end">Edit</text>
+<text x="852" y="721" font-family="Inter" font-size="16" font-weight="600" fill="#B3261E" text-anchor="end">Delete</text>
+<rect x="896" y="140" width="352" height="500" rx="10" fill="#FFFFFF" stroke="#D9DED8"/>
+<text x="916" y="180" font-family="Inter" font-size="19" font-weight="700" fill="#1C2B24" text-anchor="start">Edit Chicken Biryani</text>
+<text x="916" y="214" font-family="Inter" font-size="14" font-weight="600" fill="#1C2B24" text-anchor="start">Name</text>
+<rect x="916" y="223" width="312" height="44" rx="6" fill="#FFFFFF" stroke="#97A39C"/>
+<text x="930" y="251" font-family="Inter" font-size="16" font-weight="400" fill="#1C2B24" text-anchor="start">Chicken Biryani</text>
+<text x="916" y="298" font-family="Inter" font-size="14" font-weight="600" fill="#1C2B24" text-anchor="start">Category</text>
+<rect x="916" y="307" width="312" height="44" rx="6" fill="#FFFFFF" stroke="#97A39C"/>
+<text x="930" y="335" font-family="Inter" font-size="16" font-weight="400" fill="#1C2B24" text-anchor="start">Lunch</text>
+<text x="916" y="382" font-family="Inter" font-size="14" font-weight="600" fill="#1C2B24" text-anchor="start">Price (PKR)</text>
+<rect x="916" y="391" width="312" height="44" rx="6" fill="#FFFFFF" stroke="#97A39C"/>
+<text x="930" y="419" font-family="Inter" font-size="16" font-weight="400" fill="#1C2B24" text-anchor="start">280</text>
+<text x="916" y="466" font-family="Inter" font-size="14" font-weight="600" fill="#1C2B24" text-anchor="start">Portions in stock</text>
+<rect x="916" y="475" width="312" height="44" rx="6" fill="#FFFFFF" stroke="#97A39C"/>
+<text x="930" y="503" font-family="Inter" font-size="16" font-weight="400" fill="#1C2B24" text-anchor="start">37</text>
+<rect x="916" y="540" width="20" height="20" rx="4" fill="#1F6B4A"/>
+<path d="M920.500 550l4 4.500l7-8.500" fill="none" stroke="#FFFFFF" stroke-width="2.200"/>
+<text x="946" y="556" font-family="Inter" font-size="15" font-weight="600" fill="#1C2B24" text-anchor="start">Show on student menu</text>
+<rect x="916" y="578" width="312" height="44" rx="8" fill="#1F6B4A"/>
+<text x="1072.0" y="605.6" font-family="Inter" font-size="16" font-weight="600" fill="#FFFFFF" text-anchor="middle">Save changes</text>
+</svg>

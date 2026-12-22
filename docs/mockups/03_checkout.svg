@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844">
+<rect x="0" y="0" width="390" height="844" rx="0" fill="#F6F7F4"/>
+<rect x="0" y="0" width="390" height="100" rx="0" fill="#1F6B4A"/>
+<path d="M30 60l-9 9l9 9" fill="none" stroke="#FFFFFF" stroke-width="2.5"/>
+<text x="46" y="76" font-family="Inter" font-size="22" font-weight="700" fill="#FFFFFF" text-anchor="start">Checkout</text>
+<rect x="20" y="120" width="350" height="136" rx="10" fill="#FFFFFF" stroke="#D9DED8"/>
+<text x="36" y="152" font-family="Inter" font-size="16" font-weight="400" fill="#1C2B24" text-anchor="start">1 × Chicken Biryani</text>
+<text x="354" y="152" font-family="Inter" font-size="16" font-weight="400" fill="#1C2B24" text-anchor="end">Rs 280</text>
+<text x="36" y="184" font-family="Inter" font-size="16" font-weight="400" fill="#1C2B24" text-anchor="start">1 × Fries</text>
+<text x="354" y="184" font-family="Inter" font-size="16" font-weight="400" fill="#1C2B24" text-anchor="end">Rs 150</text>
+<text x="36" y="232" font-family="Inter" font-size="16" font-weight="700" fill="#1C2B24" text-anchor="start">Total</text>
+<text x="354" y="232" font-family="Inter" font-size="16" font-weight="700" fill="#1C2B24" text-anchor="end">Rs 430</text>
+<line x1="36" y1="204" x2="354" y2="204" stroke="#D9DED8" stroke-width="1"/>
+<text x="20" y="292" font-family="Inter" font-size="17" font-weight="700" fill="#1C2B24" text-anchor="start">Pickup time</text>
+<rect x="20" y="308" width="112" height="44" rx="6" fill="#ECEEEB" stroke="#D9DED8"/>
+<text x="76" y="335" font-family="Inter" font-size="15" font-weight="400" fill="#5B6B63" text-anchor="middle">Full</text>
+<rect x="139" y="308" width="112" height="44" rx="6" fill="#FFFFFF" stroke="#D9DED8"/>
+<text x="195" y="335" font-family="Inter" font-size="15" font-weight="400" fill="#1C2B24" text-anchor="middle">1:00 PM</text>
+<rect x="258" y="308" width="112" height="44" rx="6" fill="#1F6B4A"/>
+<text x="314" y="335" font-family="Inter" font-size="15" font-weight="600" fill="#FFFFFF" text-anchor="middle">1:15 PM</text>
+<rect x="20" y="362" width="112" height="44" rx="6" fill="#FFFFFF" stroke="#D9DED8"/>
+<text x="76" y="389" font-family="Inter" font-size="15" font-weight="400" fill="#1C2B24" text-anchor="middle">1:30 PM</text>
+<rect x="139" y="362" width="112" height="44" rx="6" fill="#FFFFFF" stroke="#D9DED8"/>
+<text x="195" y="389" font-family="Inter" font-size="15" font-weight="400" fill="#1C2B24" text-anchor="middle">1:45 PM</text>
+<rect x="258" y="362" width="112" height="44" rx="6" fill="#FFFFFF" stroke="#D9DED8"/>
+<text x="314" y="389" font-family="Inter" font-size="15" font-weight="400" fill="#1C2B24" text-anchor="middle">2:00 PM</text>
+<text x="20" y="450" font-family="Inter" font-size="17" font-weight="700" fill="#1C2B24" text-anchor="start">Pay with</text>
+<rect x="20" y="466" width="350" height="52" rx="8" fill="#E8F1EC" stroke="#1F6B4A"/>
+<circle cx="42" cy="492" r="8" fill="#FFFFFF" stroke="#1F6B4A" stroke-width="5"/>
+<text x="62" y="498" font-family="Inter" font-size="16" font-weight="600" fill="#1C2B24" text-anchor="start">Student Wallet</text>
+<text x="354" y="497" font-family="Inter" font-size="14" font-weight="400" fill="#5B6B63" text-anchor="end">Balance Rs 1,250</text>
+<rect x="20" y="528" width="350" height="52" rx="8" fill="#FFFFFF" stroke="#D9DED8"/>
+<circle cx="42" cy="554" r="8" fill="#FFFFFF" stroke="#5B6B63" stroke-width="1.5"/>
+<text x="62" y="560" font-family="Inter" font-size="16" font-weight="400" fill="#1C2B24" text-anchor="start">JazzCash</text>
+<text x="354" y="559" font-family="Inter" font-size="14" font-weight="400" fill="#5B6B63" text-anchor="end"></text>
+<rect x="20" y="590" width="350" height="52" rx="8" fill="#FFFFFF" stroke="#D9DED8"/>
+<circle cx="42" cy="616" r="8" fill="#FFFFFF" stroke="#5B6B63" stroke-width="1.5"/>
+<text x="62" y="622" font-family="Inter" font-size="16" font-weight="400" fill="#1C2B24" text-anchor="start">EasyPaisa</text>
+<text x="354" y="621" font-family="Inter" font-size="14" font-weight="400" fill="#5B6B63" text-anchor="end"></text>
+<rect x="20" y="766" width="350" height="52" rx="8" fill="#1F6B4A"/>
+<text x="195.0" y="797.6" font-family="Inter" font-size="16" font-weight="600" fill="#FFFFFF" text-anchor="middle">Pay Rs 430</text>
+</svg>
